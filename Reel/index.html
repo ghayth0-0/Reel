@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#120d27" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <title>Reel</title>
+    <style>
+      :root{--a:#8b5cff;--b:#ff4fa3;--bg:#120d27;--card:#211946;--ink:#f4f0ff;--dim:#a79dcc;--line:#3a2e6b;--sat:env(safe-area-inset-top,0px);--sar:env(safe-area-inset-right,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px)}
+      html,body,#root{height:100%;width:100%;margin:0}
+      html,body{background:#07060c;background-image:radial-gradient(ellipse 80% 320px at 50% -60px,rgba(139,92,255,.28),transparent 70%);background-repeat:no-repeat}
+      #root{display:flex;flex-direction:column;height:100%;height:100dvh;min-height:0;overflow:hidden}
+      #root>div{width:100%;max-width:1080px;margin:0 auto;height:100dvh;min-height:0;overflow:hidden;box-shadow:0 0 80px rgba(0,0,0,.55)}
+      body{overflow:hidden;overscroll-behavior:none;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:15px;-webkit-font-smoothing:antialiased;color:var(--ink);-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+      *{box-sizing:border-box}
+      [data-pe="none"],[data-pe="box-none"]{pointer-events:none!important}
+      [data-pe="box-none"]>*:not([data-pe="none"]):not([data-pe="box-none"]){pointer-events:auto!important}
+      .reel-dnd-row{touch-action:manipulation}
+      .reel-dnd-handle{touch-action:none;cursor:grab}
+      img{max-width:100%}
+      input,textarea,button,select{font:inherit;color:inherit}
+      input,textarea{-webkit-user-select:text;user-select:text}
+      [role="button"],button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}
+      [role="button"]:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+      ::-webkit-scrollbar{width:0;height:0}
+      *{scrollbar-width:none}
+      @keyframes reel-spin{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
